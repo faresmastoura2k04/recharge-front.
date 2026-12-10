@@ -53,3 +53,4 @@ scripts/seed.mjs  données de démonstration
 copiez le contenu de ce dossier dans `src/main/resources/static/` du backend (même origine, pas de CORS),
 ou ajoutez une configuration CORS côté Spring Boot si le frontend est hébergé ailleurs.
 # recharge-front.
+# recharge-front.
